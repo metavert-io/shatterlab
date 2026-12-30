@@ -1,0 +1,34 @@
+{
+  "name": "shatterlab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A materials lab with a high-speed camera: an air cannon fires a steel ball through glass, porcelain, ice, wood, metal, clay, concrete and brick, each breaking in its own way, and then you fire your own shot. Made with Daedala, live in three.js WebGPU.",
+  "license": "MIT",
+  "homepage": "https://metavert.io/3dweb/shatterlab",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "data": "node tools/fetch-data.mjs",
+    "assets": "node tools/fetch-assets.mjs",
+    "lab": "node tools/stage/write-lab.mjs",
+    "bake": "node --import ./tools/register.mjs tools/daedala-cli.mjs bake",
+    "test": "node tools/stage/write-lab.mjs --check && node --import ./tools/register.mjs tools/scene-checks.mjs && node --test test/*.test.js",
+    "daedala": "node --import ./tools/register.mjs tools/daedala-cli.mjs",
+    "gauntlet": "node --import ./tools/register.mjs tools/stage/gauntlet.mjs",
+    "dev": "vite web",
+    "build": "vite build web",
+    "preview": "vite preview web",
+    "shot": "node tools/shot.mjs"
+  },
+  "dependencies": {
+    "@dimforge/rapier3d-simd-compat": "0.21.0",
+    "daedala": "github:metavert-io/daedala#v0.1.6",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.0",
+    "vite": "^7.0.0"
+  }
+}

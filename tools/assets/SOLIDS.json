@@ -1,0 +1,29 @@
+{
+  "doc": "SOLIDS' Poly Haven assets (node tools/fetch-assets.mjs --role SOLIDS): the targets' surfaces and their insides where they break. Oak veneer for both boards' side grain (the pine's in its own colour, for a straight-grained board with no knots where the simulation has none; their end grain stays procedural: Poly Haven has none), the paver's cast face (a cast concrete with its sand, fine aggregate and pits) and the aggregate its breaks show, the brick's face and the wet clay inside it, porcelain's bisque on its breaks. 2048 only for the wood, where the camera comes closest.",
+  "textures": {
+    "solids_oak": {
+      "id": "oak_veneer_01",
+      "size": 2048
+    },
+    "solids_paver": {
+      "id": "gravel_concrete_04",
+      "size": 1024
+    },
+    "solids_aggregate": {
+      "id": "gravel_embedded_concrete",
+      "size": 1024
+    },
+    "solids_brick": {
+      "id": "red_brick_03",
+      "size": 1024
+    },
+    "solids_clay": {
+      "id": "brown_mud_02",
+      "size": 1024
+    },
+    "solids_bisque": {
+      "id": "clay_plaster",
+      "size": 1024
+    }
+  }
+}

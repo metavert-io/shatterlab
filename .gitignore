@@ -1,0 +1,12 @@
+node_modules/
+local/
+.daedala/
+web/dist/
+out/
+scenes/out/
+# fetched (npm run data) or baked
+web/public/data/
+web/public/assets/
+assets-src/
+*.log
+.DS_Store

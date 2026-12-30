@@ -1,0 +1,13 @@
+{
+  "doc": "BONDS's Poly Haven assets (node tools/fetch-assets.mjs --role BONDS): the brick wall's bricks (each brick one whole brick of the photograph, web/src/bonds/brick-cells.json), its mortar and a broken brick's fired clay; the steel sheet's and panel's micro-surface; the concrete beam's faces and its broken faces' aggregate; the rebar's mill scale; the wrecking ball's worn paint.",
+  "textures": {
+    "bonds_brick": { "id": "brick_wall_001", "size": 1024 },
+    "bonds_mortar": { "id": "granular_concrete", "size": 512 },
+    "bonds_clay": { "id": "red_sand", "size": 512 },
+    "bonds_steel": { "id": "blue_metal_plate", "size": 1024 },
+    "bonds_concrete": { "id": "concrete_wall_006", "size": 1024 },
+    "bonds_concrete_broken": { "id": "gravel_embedded_concrete", "size": 1024 },
+    "bonds_rebar": { "id": "rusty_metal_02", "size": 512 },
+    "bonds_painted": { "id": "green_metal_rust", "size": 1024 }
+  }
+}

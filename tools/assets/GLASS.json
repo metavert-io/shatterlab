@@ -1,0 +1,10 @@
+{
+  "doc": "GLASS's Poly Haven assets (node tools/fetch-assets.mjs --role GLASS): the bottle's press's drip tray, a rubber track's normal map under the module's own colour (Poly Haven has no plain rubber); the press's steel is plain polished and ground metal, its painted table and frame STAGE's 'paint', as the other presses use. The glass itself reflects and refracts STAGE's 'studio' HDRI.",
+  "textures": {
+    "glass-rubber": {
+      "id": "rubberized_track",
+      "size": 1024
+    }
+  },
+  "hdris": {}
+}

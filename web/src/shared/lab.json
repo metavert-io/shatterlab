@@ -1,0 +1,2222 @@
+{
+ "version": 1,
+ "units": "metres, seconds, kilograms; y up, the lab floor y = 0; the Gauntlet line along +x in the plane z = 0; the camera side +z",
+ "ball": {
+  "kind": "sphere",
+  "diameter": 0.05,
+  "mass": 0.5138,
+  "density": 7850,
+  "material": "steel",
+  "E": 200000000000,
+  "nu": 0.29
+ },
+ "air": {
+  "rho": 1.204,
+  "cd": 0.47,
+  "g": 9.81
+ },
+ "cannon": {
+  "muzzle": [
+   0,
+   1.25,
+   0
+  ],
+  "elevationDeg": 1.6,
+  "aim": [
+   0.9996,
+   0.0279,
+   0
+  ],
+  "bore": 0.051,
+  "barrelLength": 1.7,
+  "gauntletSpeed": 60,
+  "speedRange": [
+   10,
+   60
+  ],
+  "doc": "An air cannon: a pressure tank behind a 1.7 m smooth-bore barrel. The ball leaves the muzzle at cannon.muzzle along cannon.aim at the chosen speed."
+ },
+ "studio": {
+  "floor": {
+   "y": 0,
+   "min": [
+    -11,
+    0,
+    -4.2
+   ],
+   "max": [
+    17.7,
+    0,
+    10
+   ],
+   "finish": "polished concrete"
+  },
+  "backdrop": {
+   "z": -3.4,
+   "height": 5.2,
+   "cove": 1.2,
+   "min": -10.5,
+   "max": 16.7,
+   "grid": {
+    "minor": 0.1,
+    "major": 0.5,
+    "numbered": 1
+   }
+  },
+  "rail": {
+   "y": 0,
+   "z": 0,
+   "from": -2.6,
+   "to": 11,
+   "width": 0.16,
+   "height": 0.1
+  },
+  "ceiling": 6.5
+ },
+ "stations": [
+  {
+   "id": "annealed",
+   "order": 1,
+   "role": "GLASS",
+   "tier": 1,
+   "material": "annealed glass",
+   "label": "Annealed glass",
+   "note": "soda-lime float glass, 4 mm",
+   "module": "glass/annealed",
+   "data": "data/glass/annealed/",
+   "centre": [
+    1.2,
+    1.2816,
+    0
+   ],
+   "impact": [
+    1.2,
+    1.2816,
+    0
+   ],
+   "target": {
+    "kind": "pane",
+    "size": [
+     0.004,
+     0.5,
+     0.5
+    ],
+    "min": [
+     -0.002,
+     -0.25,
+     -0.25
+    ],
+    "max": [
+     0.002,
+     0.25,
+     0.25
+    ],
+    "base": 1.0316
+   },
+   "window": {
+    "entry": 0.9,
+    "exit": 1.5
+   },
+   "stand": {
+    "kind": "frame",
+    "uprights": [
+     [
+      1.2,
+      1.2816,
+      -0.29
+     ],
+     [
+      1.2,
+      1.2816,
+      0.29
+     ]
+    ],
+    "top": 1.5816,
+    "clamps": [
+     {
+      "centre": [
+       1.2,
+       1.0466,
+       -0.235
+      ],
+      "size": [
+       0.03,
+       0.05,
+       0.05
+      ]
+     },
+     {
+      "centre": [
+       1.2,
+       1.0466,
+       0.235
+      ],
+      "size": [
+       0.03,
+       0.05,
+       0.05
+      ]
+     },
+     {
+      "centre": [
+       1.2,
+       1.5166,
+       -0.235
+      ],
+      "size": [
+       0.03,
+       0.05,
+       0.05
+      ]
+     },
+     {
+      "centre": [
+       1.2,
+       1.5166,
+       0.235
+      ],
+      "size": [
+       0.03,
+       0.05,
+       0.05
+      ]
+     }
+    ]
+   },
+   "nominal": {
+    "t": 0.0201,
+    "speedIn": 59.9167,
+    "retention": 0.95,
+    "aligned": true
+   },
+   "shot": {
+    "look": [
+     1.25,
+     1.2816,
+     0
+    ],
+    "distance": 1.3,
+    "azimuth": 38,
+    "elevation": 9,
+    "fov": 32
+   }
+  },
+  {
+   "id": "tempered",
+   "order": 2,
+   "role": "GLASS",
+   "tier": 1,
+   "material": "tempered glass",
+   "label": "Tempered glass",
+   "note": "fully tempered soda-lime, 6 mm",
+   "module": "glass/tempered",
+   "data": "data/glass/tempered/",
+   "centre": [
+    2.2,
+    1.3052,
+    -0.0007
+   ],
+   "impact": [
+    2.2,
+    1.3052,
+    -0.0007
+   ],
+   "target": {
+    "kind": "pane",
+    "size": [
+     0.006,
+     0.5,
+     0.5
+    ],
+    "min": [
+     -0.003,
+     -0.25,
+     -0.25
+    ],
+    "max": [
+     0.003,
+     0.25,
+     0.25
+    ],
+    "base": 1.0552
+   },
+   "window": {
+    "entry": 1.9,
+    "exit": 2.5
+   },
+   "stand": {
+    "kind": "frame",
+    "uprights": [
+     [
+      2.2,
+      1.3052,
+      -0.2907
+     ],
+     [
+      2.2,
+      1.3052,
+      0.2893
+     ]
+    ],
+    "top": 1.6052,
+    "clamps": [
+     {
+      "centre": [
+       2.2,
+       1.0702,
+       -0.2357
+      ],
+      "size": [
+       0.03,
+       0.05,
+       0.05
+      ]
+     },
+     {
+      "centre": [
+       2.2,
+       1.0702,
+       0.2343
+      ],
+      "size": [
+       0.03,
+       0.05,
+       0.05
+      ]
+     },
+     {
+      "centre": [
+       2.2,
+       1.5402,
+       -0.2357
+      ],
+      "size": [
+       0.03,
+       0.05,
+       0.05
+      ]
+     },
+     {
+      "centre": [
+       2.2,
+       1.5402,
+       0.2343
+      ],
+      "size": [
+       0.03,
+       0.05,
+       0.05
+      ]
+     }
+    ]
+   },
+   "nominal": {
+    "t": 0.0377,
+    "speedIn": 56.8553,
+    "retention": 0.9,
+    "aligned": true
+   },
+   "shot": {
+    "look": [
+     2.25,
+     1.3052,
+     0
+    ],
+    "distance": 1.3,
+    "azimuth": 38,
+    "elevation": 9,
+    "fov": 32
+   }
+  },
+  {
+   "id": "laminated",
+   "order": 3,
+   "role": "GLASS",
+   "tier": 1,
+   "material": "laminated glass",
+   "label": "Laminated glass",
+   "note": "3 mm + 0.76 mm PVB + 3 mm annealed",
+   "module": "glass/laminated",
+   "data": "data/glass/laminated/",
+   "centre": [
+    3.2,
+    1.3267,
+    -0.0013
+   ],
+   "impact": [
+    3.2,
+    1.3267,
+    -0.0013
+   ],
+   "target": {
+    "kind": "pane",
+    "size": [
+     0.00676,
+     0.5,
+     0.5
+    ],
+    "min": [
+     -0.0034,
+     -0.25,
+     -0.25
+    ],
+    "max": [
+     0.0034,
+     0.25,
+     0.25
+    ],
+    "base": 1.0767
+   },
+   "window": {
+    "entry": 2.9,
+    "exit": 3.5
+   },
+   "stand": {
+    "kind": "frame",
+    "uprights": [
+     [
+      3.2,
+      1.3267,
+      -0.2913
+     ],
+     [
+      3.2,
+      1.3267,
+      0.2887
+     ]
+    ],
+    "top": 1.6267,
+    "clamps": [
+     {
+      "centre": [
+       3.2,
+       1.0917,
+       -0.2363
+      ],
+      "size": [
+       0.03,
+       0.05,
+       0.05
+      ]
+     },
+     {
+      "centre": [
+       3.2,
+       1.0917,
+       0.2337
+      ],
+      "size": [
+       0.03,
+       0.05,
+       0.05
+      ]
+     },
+     {
+      "centre": [
+       3.2,
+       1.5617,
+       -0.2363
+      ],
+      "size": [
+       0.03,
+       0.05,
+       0.05
+      ]
+     },
+     {
+      "centre": [
+       3.2,
+       1.5617,
+       0.2337
+      ],
+      "size": [
+       0.03,
+       0.05,
+       0.05
+      ]
+     }
+    ]
+   },
+   "nominal": {
+    "t": 0.0573,
+    "speedIn": 51.1105,
+    "retention": 0.85,
+    "aligned": true
+   },
+   "shot": {
+    "look": [
+     3.25,
+     1.3267,
+     0
+    ],
+    "distance": 1.3,
+    "azimuth": 38,
+    "elevation": 9,
+    "fov": 32
+   }
+  },
+  {
+   "id": "plate",
+   "order": 4,
+   "role": "SOLIDS",
+   "tier": 1,
+   "material": "ceramic",
+   "label": "Ceramic plate",
+   "note": "a glazed stoneware dinner plate on edge, 270 mm, its face to the ball",
+   "module": "solids/plate",
+   "data": "data/solids/plate/",
+   "centre": [
+    4.1,
+    1.3454,
+    0.0017
+   ],
+   "impact": [
+    4.1,
+    1.3454,
+    0.0017
+   ],
+   "target": {
+    "kind": "plate",
+    "size": [
+     0.025,
+     0.27,
+     0.27
+    ],
+    "min": [
+     -0.0125,
+     -0.135,
+     -0.135
+    ],
+    "max": [
+     0.0125,
+     0.135,
+     0.135
+    ],
+    "base": 1.2104
+   },
+   "window": {
+    "entry": 3.8,
+    "exit": 4.4
+   },
+   "stand": {
+    "kind": "post",
+    "top": 1.2304,
+    "clamps": [
+     {
+      "centre": [
+       4.1,
+       1.2254,
+       0.0017
+      ],
+      "size": [
+       0.04,
+       0.03,
+       0.06
+      ]
+     }
+    ]
+   },
+   "nominal": {
+    "t": 0.0781,
+    "speedIn": 43.3984,
+    "retention": 0.85,
+    "aligned": true
+   },
+   "shot": {
+    "look": [
+     4.15,
+     1.3454,
+     0
+    ],
+    "distance": 0.9,
+    "azimuth": 28,
+    "elevation": 9,
+    "fov": 32
+   }
+  },
+  {
+   "id": "ice",
+   "order": 5,
+   "role": "SOLIDS",
+   "tier": 1,
+   "material": "ice",
+   "label": "Ice slab",
+   "note": "clear ice, a 30 mm slab standing on edge on a small table",
+   "module": "solids/ice",
+   "data": "data/solids/ice/",
+   "centre": [
+    5,
+    1.3601,
+    0.0048
+   ],
+   "impact": [
+    5,
+    1.3601,
+    0.0048
+   ],
+   "target": {
+    "kind": "block",
+    "size": [
+     0.03,
+     0.22,
+     0.22
+    ],
+    "min": [
+     -0.015,
+     -0.11,
+     -0.11
+    ],
+    "max": [
+     0.015,
+     0.11,
+     0.11
+    ],
+    "base": 1.2501
+   },
+   "window": {
+    "entry": 4.7,
+    "exit": 5.3
+   },
+   "stand": {
+    "kind": "table",
+    "top": 1.2501,
+    "size": [
+     0.3,
+     0.3
+    ],
+    "clamps": []
+   },
+   "nominal": {
+    "t": 0.1026,
+    "speedIn": 36.8502,
+    "retention": 0.8,
+    "aligned": true
+   },
+   "shot": {
+    "look": [
+     5.05,
+     1.3601,
+     0
+    ],
+    "distance": 0.9,
+    "azimuth": 28,
+    "elevation": 9,
+    "fov": 32
+   }
+  },
+  {
+   "id": "wood-side",
+   "order": 6,
+   "role": "SOLIDS",
+   "tier": 1,
+   "material": "wood",
+   "label": "Wood plank, side-on",
+   "note": "a pine board on end, held top and bottom, struck on its face across the grain (bending: greenstick, splinters)",
+   "module": "solids/wood-side",
+   "data": "data/solids/wood-side/",
+   "centre": [
+    5.9,
+    1.3702,
+    0.0084
+   ],
+   "impact": [
+    5.9,
+    1.3702,
+    0.0084
+   ],
+   "target": {
+    "kind": "plank",
+    "size": [
+     0.019,
+     0.6,
+     0.14
+    ],
+    "min": [
+     -0.0095,
+     -0.3,
+     -0.07
+    ],
+    "max": [
+     0.0095,
+     0.3,
+     0.07
+    ],
+    "base": 1.0702
+   },
+   "window": {
+    "entry": 5.6,
+    "exit": 6.2
+   },
+   "stand": {
+    "kind": "beam",
+    "uprights": [
+     [
+      5.9,
+      1.3702,
+      -0.1116
+     ],
+     [
+      5.9,
+      1.3702,
+      0.1284
+     ]
+    ],
+    "top": 1.7302,
+    "clamps": [
+     {
+      "centre": [
+       5.9,
+       1.1002,
+       0.0084
+      ],
+      "size": [
+       0.05,
+       0.06,
+       0.16
+      ]
+     },
+     {
+      "centre": [
+       5.9,
+       1.6402,
+       0.0084
+      ],
+      "size": [
+       0.05,
+       0.06,
+       0.16
+      ]
+     }
+    ]
+   },
+   "nominal": {
+    "t": 0.1332,
+    "speedIn": 29.451,
+    "retention": 0.8,
+    "aligned": true
+   },
+   "shot": {
+    "look": [
+     5.95,
+     1.3702,
+     0
+    ],
+    "distance": 1.56,
+    "azimuth": 28,
+    "elevation": 9,
+    "fov": 32
+   }
+  },
+  {
+   "id": "wood-end",
+   "order": 7,
+   "role": "SOLIDS",
+   "tier": 1,
+   "material": "wood",
+   "label": "Wood plank, end-on",
+   "note": "a pine board lying along the line, struck on its end grain (it splits along the grain), its far end in a vise",
+   "module": "solids/wood-end",
+   "data": "data/solids/wood-end/",
+   "centre": [
+    6.8,
+    1.3563,
+    0.0138
+   ],
+   "impact": [
+    6.8,
+    1.3563,
+    0.0138
+   ],
+   "target": {
+    "kind": "plank",
+    "size": [
+     0.2,
+     0.09,
+     0.019
+    ],
+    "min": [
+     -0.015,
+     -0.045,
+     -0.0095
+    ],
+    "max": [
+     0.185,
+     0.045,
+     0.0095
+    ],
+    "base": 1.3113
+   },
+   "window": {
+    "entry": 6.52,
+    "exit": 7.08
+   },
+   "stand": {
+    "kind": "vise",
+    "top": 1.3113,
+    "clamps": [
+     {
+      "centre": [
+       6.945,
+       1.3563,
+       0.0138
+      ],
+      "size": [
+       0.08,
+       0.11,
+       0.049
+      ]
+     }
+    ]
+   },
+   "nominal": {
+    "t": 0.1715,
+    "speedIn": 23.5422,
+    "retention": 0.75,
+    "aligned": true
+   },
+   "shot": {
+    "look": [
+     6.85,
+     1.3563,
+     0
+    ],
+    "distance": 0.9,
+    "azimuth": 28,
+    "elevation": 9,
+    "fov": 32
+   }
+  },
+  {
+   "id": "sheet",
+   "order": 8,
+   "role": "BONDS",
+   "tier": 2,
+   "material": "sheet metal",
+   "label": "Sheet metal",
+   "note": "a 1 mm aluminium sheet clamped at its corners",
+   "module": "bonds/sheet",
+   "data": "data/bonds/sheet/",
+   "centre": [
+    7.7,
+    1.15,
+    0
+   ],
+   "impact": [
+    7.7,
+    1.15,
+    0
+   ],
+   "target": {
+    "kind": "sheet",
+    "size": [
+     0.001,
+     0.5,
+     0.5
+    ],
+    "min": [
+     -0.0005,
+     -0.25,
+     -0.25
+    ],
+    "max": [
+     0.0005,
+     0.25,
+     0.25
+    ],
+    "base": 0.9
+   },
+   "window": {
+    "entry": 7.4,
+    "exit": 8
+   },
+   "stand": {
+    "kind": "frame",
+    "uprights": [
+     [
+      7.7,
+      1.15,
+      -0.29
+     ],
+     [
+      7.7,
+      1.15,
+      0.29
+     ]
+    ],
+    "top": 1.45,
+    "clamps": [
+     {
+      "centre": [
+       7.7,
+       0.915,
+       -0.235
+      ],
+      "size": [
+       0.03,
+       0.05,
+       0.05
+      ]
+     },
+     {
+      "centre": [
+       7.7,
+       0.915,
+       0.235
+      ],
+      "size": [
+       0.03,
+       0.05,
+       0.05
+      ]
+     },
+     {
+      "centre": [
+       7.7,
+       1.385,
+       -0.235
+      ],
+      "size": [
+       0.03,
+       0.05,
+       0.05
+      ]
+     },
+     {
+      "centre": [
+       7.7,
+       1.385,
+       0.235
+      ],
+      "size": [
+       0.03,
+       0.05,
+       0.05
+      ]
+     }
+    ]
+   },
+   "nominal": {
+    "t": 0.2226,
+    "speedIn": 40,
+    "retention": 0.8,
+    "aligned": false
+   },
+   "single": {
+    "speed": 40,
+    "y": 1.15,
+    "source": "chosen: BONDS's meta.json has the sheet only at a chain speed; 40 m/s as the wall's own shot"
+   },
+   "shot": {
+    "look": [
+     7.75,
+     1.15,
+     0
+    ],
+    "distance": 1.3,
+    "azimuth": 38,
+    "elevation": 9,
+    "fov": 32
+   }
+  },
+  {
+   "id": "brick",
+   "order": 9,
+   "role": "SOLIDS",
+   "tier": 1,
+   "material": "clay brick",
+   "label": "Clay brick",
+   "note": "a standard fired-clay brick, 215 x 102.5 x 65 mm, its stretcher face to the ball",
+   "module": "solids/brick",
+   "data": "data/solids/brick/",
+   "centre": [
+    8.5,
+    0.9,
+    0
+   ],
+   "impact": [
+    8.5,
+    0.9,
+    0
+   ],
+   "target": {
+    "kind": "block",
+    "size": [
+     0.1025,
+     0.065,
+     0.215
+    ],
+    "min": [
+     -0.0512,
+     -0.0325,
+     -0.1075
+    ],
+    "max": [
+     0.0513,
+     0.0325,
+     0.1075
+    ],
+    "base": 0.8675
+   },
+   "window": {
+    "entry": 8.2,
+    "exit": 8.8
+   },
+   "stand": {
+    "kind": "table",
+    "top": 0.8675,
+    "size": [
+     0.3,
+     0.3
+    ],
+    "clamps": []
+   },
+   "nominal": {
+    "t": 0.2679,
+    "speedIn": 15,
+    "retention": 0.7,
+    "aligned": false
+   },
+   "single": {
+    "speed": 15,
+    "y": 0.9,
+    "source": "SOLIDS (tools/solids/targets.mjs shotSpeed)"
+   },
+   "shot": {
+    "look": [
+     8.55,
+     0.9,
+     0
+    ],
+    "distance": 0.9,
+    "azimuth": 28,
+    "elevation": 9,
+    "fov": 32
+   }
+  },
+  {
+   "id": "concrete",
+   "order": 10,
+   "role": "SOLIDS",
+   "tier": 1,
+   "material": "concrete",
+   "label": "Concrete paver",
+   "note": "a 30 mm concrete paver standing on edge on a small table",
+   "module": "solids/concrete",
+   "data": "data/solids/concrete/",
+   "centre": [
+    9.3,
+    0.95,
+    0
+   ],
+   "impact": [
+    9.3,
+    0.95,
+    0
+   ],
+   "target": {
+    "kind": "block",
+    "size": [
+     0.03,
+     0.25,
+     0.25
+    ],
+    "min": [
+     -0.015,
+     -0.125,
+     -0.125
+    ],
+    "max": [
+     0.015,
+     0.125,
+     0.125
+    ],
+    "base": 0.825
+   },
+   "window": {
+    "entry": 9,
+    "exit": 9.6
+   },
+   "stand": {
+    "kind": "table",
+    "top": 0.825,
+    "size": [
+     0.3,
+     0.3
+    ],
+    "clamps": []
+   },
+   "nominal": {
+    "t": 0.3134,
+    "speedIn": 35,
+    "retention": 0.6,
+    "aligned": false
+   },
+   "single": {
+    "speed": 35,
+    "y": 0.95,
+    "source": "SOLIDS (tools/solids/targets.mjs shotSpeed)"
+   },
+   "shot": {
+    "look": [
+     9.35,
+     0.95,
+     0
+    ],
+    "distance": 0.9,
+    "azimuth": 28,
+    "elevation": 9,
+    "fov": 32
+   }
+  },
+  {
+   "id": "wall",
+   "order": 11,
+   "role": "BONDS",
+   "tier": 2,
+   "material": "brick wall",
+   "label": "Brick wall",
+   "note": "a single-leaf wall of clay bricks in mortar on the floor",
+   "module": "bonds/wall",
+   "data": "data/bonds/wall/",
+   "centre": [
+    10.2,
+    0.5,
+    0
+   ],
+   "impact": [
+    10.2,
+    0.42,
+    0
+   ],
+   "target": {
+    "kind": "wall",
+    "size": [
+     0.1025,
+     1,
+     1.2
+    ],
+    "min": [
+     -0.0512,
+     -0.5,
+     -0.6
+    ],
+    "max": [
+     0.0513,
+     0.5,
+     0.6
+    ],
+    "base": 0
+   },
+   "window": {
+    "entry": 9.9,
+    "exit": 10.5
+   },
+   "stand": {
+    "kind": "floor",
+    "top": 0,
+    "clamps": []
+   },
+   "nominal": {
+    "t": 0.3645,
+    "speedIn": 60,
+    "retention": 0,
+    "aligned": false
+   },
+   "single": {
+    "speed": 60,
+    "y": 0.42,
+    "source": "BONDS (wall-60: the struck bricks burst out of the back, the rest stands)"
+   },
+   "shot": {
+    "look": [
+     10.25,
+     0.5,
+     0
+    ],
+    "distance": 3.12,
+    "azimuth": 28,
+    "elevation": 9,
+    "fov": 32
+   }
+  },
+  {
+   "id": "press-can",
+   "order": 12,
+   "role": "BONDS",
+   "tier": 2,
+   "material": "aluminium can",
+   "label": "The Press: an aluminium can",
+   "note": "a 3104-H19 can, 66 x 115 mm, crushed 60 mm: diamond folds from 1,066 N",
+   "module": "bonds/index",
+   "data": "data/bonds/can/",
+   "centre": [
+    -4.3,
+    0.86,
+    -1.1
+   ],
+   "impact": [
+    -4.3,
+    0.86,
+    -1.1
+   ],
+   "set": {
+    "kind": "press",
+    "bed": 0.24,
+    "height": 0.115,
+    "platenFrom": 0.115,
+    "travel": 0.06,
+    "speed": 0.01,
+    "opening": 0.36
+   },
+   "target": {
+    "kind": "press",
+    "size": [
+     0.24,
+     0.115,
+     0.24
+    ],
+    "min": [
+     -0.2,
+     -0.2,
+     -0.2
+    ],
+    "max": [
+     0.2,
+     0.2,
+     0.2
+    ],
+    "base": 0.86
+   },
+   "stand": {
+    "kind": "set",
+    "clamps": []
+   },
+   "window": {
+    "entry": -4.6,
+    "exit": -4
+   },
+   "nominal": {
+    "t": 0,
+    "speedIn": 0,
+    "retention": 0
+   },
+   "shot": {
+    "look": [
+     -4.3,
+     0.929,
+     -1.1
+    ],
+    "distance": 0.75,
+    "azimuth": 18,
+    "elevation": 6,
+    "fov": 30
+   }
+  },
+  {
+   "id": "bottle",
+   "order": 13,
+   "role": "GLASS",
+   "tier": 2,
+   "material": "soda-lime glass",
+   "label": "The burst test: a bottle of water",
+   "note": "a bottle full of water hung by its neck, more water pumped in at 1 MPa a second until the wall bursts at its hoop stress, at 3.8 MPa",
+   "module": "glass/index",
+   "data": "data/glass/bottle/",
+   "centre": [
+    -2.9,
+    0.75,
+    3.6
+   ],
+   "impact": [
+    -2.9,
+    0.75,
+    3.6
+   ],
+   "set": {
+    "kind": "bottle",
+    "size": [
+     1.6,
+     0.4,
+     1.6
+    ],
+    "own": true
+   },
+   "target": {
+    "kind": "bottle",
+    "size": [
+     1.6,
+     0.4,
+     1.6
+    ],
+    "min": [
+     -0.2,
+     -0.2,
+     -0.2
+    ],
+    "max": [
+     0.2,
+     0.2,
+     0.2
+    ],
+    "base": 0.75
+   },
+   "stand": {
+    "kind": "set",
+    "clamps": []
+   },
+   "window": {
+    "entry": -3.1999999999999997,
+    "exit": -2.6
+   },
+   "nominal": {
+    "t": 0,
+    "speedIn": 0,
+    "retention": 0
+   },
+   "shot": {
+    "look": [
+     -2.9,
+     0.91,
+     3.6
+    ],
+    "distance": 1.05,
+    "azimuth": 0,
+    "elevation": 6,
+    "fov": 34
+   }
+  },
+  {
+   "id": "press-panel",
+   "order": 14,
+   "role": "BONDS",
+   "tier": 2,
+   "material": "steel sheet",
+   "label": "The Press: a steel panel",
+   "note": "a 0.8 mm DC04 plate, 150 x 200 mm, on edge in both jaws: buckling at 848 N, creasing",
+   "module": "bonds/index",
+   "data": "data/bonds/press-panel/",
+   "centre": [
+    -5.5,
+    0.86,
+    -1.1
+   ],
+   "impact": [
+    -5.5,
+    0.86,
+    -1.1
+   ],
+   "set": {
+    "kind": "press",
+    "bed": 0.26,
+    "height": 0.2,
+    "platenFrom": 0.2,
+    "travel": 0.04,
+    "speed": 0.01,
+    "opening": 0.42
+   },
+   "target": {
+    "kind": "press",
+    "size": [
+     0.26,
+     0.2,
+     0.26
+    ],
+    "min": [
+     -0.2,
+     -0.2,
+     -0.2
+    ],
+    "max": [
+     0.2,
+     0.2,
+     0.2
+    ],
+    "base": 0.86
+   },
+   "stand": {
+    "kind": "set",
+    "clamps": []
+   },
+   "window": {
+    "entry": -5.8,
+    "exit": -5.2
+   },
+   "nominal": {
+    "t": 0,
+    "speedIn": 0,
+    "retention": 0
+   },
+   "shot": {
+    "look": [
+     -5.5,
+     0.98,
+     -1.1
+    ],
+    "distance": 0.75,
+    "azimuth": 18,
+    "elevation": 6,
+    "fov": 30
+   }
+  },
+  {
+   "id": "racking",
+   "order": 15,
+   "role": "BONDS",
+   "tier": 2,
+   "material": "brick wall",
+   "label": "Racking: a wall pushed sideways",
+   "note": "a 1.54 x 1.32 m clay brick wall between steel beams, the top pushed 30 mm: the stepped crack",
+   "module": "bonds/index",
+   "data": "data/bonds/racking/",
+   "centre": [
+    -7.9,
+    0,
+    -1.3
+   ],
+   "impact": [
+    -7.9,
+    0,
+    -1.3
+   ],
+   "set": {
+    "kind": "racking",
+    "size": [
+     1.54,
+     1.32,
+     0.1
+    ],
+    "overall": 1.62,
+    "ram": "left"
+   },
+   "target": {
+    "kind": "racking",
+    "size": [
+     1.54,
+     1.32,
+     0.1
+    ],
+    "min": [
+     -0.2,
+     -0.2,
+     -0.2
+    ],
+    "max": [
+     0.2,
+     0.2,
+     0.2
+    ],
+    "base": 0
+   },
+   "stand": {
+    "kind": "set",
+    "clamps": []
+   },
+   "window": {
+    "entry": -8.200000000000001,
+    "exit": -7.6000000000000005
+   },
+   "nominal": {
+    "t": 0,
+    "speedIn": 0,
+    "retention": 0
+   },
+   "shot": {
+    "look": [
+     -7.85,
+     0.75,
+     -1.3
+    ],
+    "distance": 3.3,
+    "azimuth": -24,
+    "elevation": 7,
+    "fov": 38
+   }
+  },
+  {
+   "id": "beam",
+   "order": 16,
+   "role": "BONDS",
+   "tier": 2,
+   "material": "concrete",
+   "label": "A reinforced concrete beam",
+   "note": "a 1 m beam, 120 x 120 mm, two 12 mm bars, struck at mid-span by a 20 kg weight at 8 m/s",
+   "module": "bonds/index",
+   "data": "data/bonds/beam/",
+   "centre": [
+    -4.9,
+    0.42,
+    1.35
+   ],
+   "impact": [
+    -4.9,
+    0.42,
+    1.35
+   ],
+   "set": {
+    "kind": "beam",
+    "size": [
+     1,
+     0.12,
+     0.12
+    ]
+   },
+   "target": {
+    "kind": "beam",
+    "size": [
+     1,
+     0.12,
+     0.12
+    ],
+    "min": [
+     -0.2,
+     -0.2,
+     -0.2
+    ],
+    "max": [
+     0.2,
+     0.2,
+     0.2
+    ],
+    "base": 0.42
+   },
+   "stand": {
+    "kind": "set",
+    "clamps": []
+   },
+   "window": {
+    "entry": -5.2,
+    "exit": -4.6000000000000005
+   },
+   "nominal": {
+    "t": 0,
+    "speedIn": 0,
+    "retention": 0
+   },
+   "shot": {
+    "look": [
+     -4.9,
+     0.5,
+     1.35
+    ],
+    "distance": 1.6,
+    "azimuth": 16,
+    "elevation": 10,
+    "fov": 32
+   }
+  },
+  {
+   "id": "tear-paper",
+   "order": 17,
+   "role": "BONDS",
+   "tier": 2,
+   "material": "paper",
+   "label": "Tearing: paper",
+   "note": "an 80 g/m2 sheet, 0.4 m, struck by the ball at 20 m/s",
+   "module": "bonds/index",
+   "data": "data/bonds/tear-paper/",
+   "centre": [
+    -6.9,
+    0.9,
+    0.55
+   ],
+   "impact": [
+    -6.9,
+    0.9,
+    0.55
+   ],
+   "set": {
+    "kind": "tear",
+    "size": 0.4
+   },
+   "target": {
+    "kind": "tear",
+    "size": 0.4,
+    "min": [
+     -0.2,
+     -0.2,
+     -0.2
+    ],
+    "max": [
+     0.2,
+     0.2,
+     0.2
+    ],
+    "base": 0.9
+   },
+   "stand": {
+    "kind": "set",
+    "clamps": []
+   },
+   "window": {
+    "entry": -7.2,
+    "exit": -6.6000000000000005
+   },
+   "nominal": {
+    "t": 0,
+    "speedIn": 0,
+    "retention": 0
+   },
+   "shot": {
+    "look": [
+     -6.88,
+     0.9,
+     0.55
+    ],
+    "distance": 1.1,
+    "azimuth": -58,
+    "elevation": 4,
+    "fov": 30
+   }
+  },
+  {
+   "id": "tear-cardboard",
+   "order": 18,
+   "role": "BONDS",
+   "tier": 2,
+   "material": "cardboard",
+   "label": "Tearing: cardboard",
+   "note": "test liner board, 0.4 m, struck by the ball at 20 m/s",
+   "module": "bonds/index",
+   "data": "data/bonds/tear-cardboard/",
+   "centre": [
+    -6.9,
+    0.9,
+    1.25
+   ],
+   "impact": [
+    -6.9,
+    0.9,
+    1.25
+   ],
+   "set": {
+    "kind": "tear",
+    "size": 0.4
+   },
+   "target": {
+    "kind": "tear",
+    "size": 0.4,
+    "min": [
+     -0.2,
+     -0.2,
+     -0.2
+    ],
+    "max": [
+     0.2,
+     0.2,
+     0.2
+    ],
+    "base": 0.9
+   },
+   "stand": {
+    "kind": "set",
+    "clamps": []
+   },
+   "window": {
+    "entry": -7.2,
+    "exit": -6.6000000000000005
+   },
+   "nominal": {
+    "t": 0,
+    "speedIn": 0,
+    "retention": 0
+   },
+   "shot": {
+    "look": [
+     -6.88,
+     0.9,
+     1.25
+    ],
+    "distance": 1.1,
+    "azimuth": -58,
+    "elevation": 4,
+    "fov": 30
+   }
+  },
+  {
+   "id": "tear-fabric",
+   "order": 19,
+   "role": "BONDS",
+   "tier": 2,
+   "material": "cotton",
+   "label": "Tearing: cotton",
+   "note": "a cotton plain weave, 0.4 m, struck by the ball at 20 m/s",
+   "module": "bonds/index",
+   "data": "data/bonds/tear-fabric/",
+   "centre": [
+    -6.9,
+    0.9,
+    1.95
+   ],
+   "impact": [
+    -6.9,
+    0.9,
+    1.95
+   ],
+   "set": {
+    "kind": "tear",
+    "size": 0.4
+   },
+   "target": {
+    "kind": "tear",
+    "size": 0.4,
+    "min": [
+     -0.2,
+     -0.2,
+     -0.2
+    ],
+    "max": [
+     0.2,
+     0.2,
+     0.2
+    ],
+    "base": 0.9
+   },
+   "stand": {
+    "kind": "set",
+    "clamps": []
+   },
+   "window": {
+    "entry": -7.2,
+    "exit": -6.6000000000000005
+   },
+   "nominal": {
+    "t": 0,
+    "speedIn": 0,
+    "retention": 0
+   },
+   "shot": {
+    "look": [
+     -6.88,
+     0.9,
+     1.95
+    ],
+    "distance": 1.1,
+    "azimuth": -58,
+    "elevation": 4,
+    "fov": 30
+   }
+  },
+  {
+   "id": "wreck",
+   "order": 20,
+   "role": "BONDS",
+   "tier": 2,
+   "material": "brick wall",
+   "label": "The wrecking ball",
+   "note": "a free-standing clay brick wall, 2.2 x 1.5 m, struck at mid-height by a 300 kg ball on a 4 m line at 5 m/s",
+   "module": "bonds/index",
+   "data": "data/bonds/wreck-5/",
+   "centre": [
+    13.2,
+    0,
+    0.7
+   ],
+   "impact": [
+    13.2,
+    0,
+    0.7
+   ],
+   "set": {
+    "kind": "wreck",
+    "size": [
+     2.2,
+     1.5,
+     0.1
+    ],
+    "pivot": [
+     13.2,
+     4.72,
+     0.44
+    ],
+    "line": 4,
+    "ball": 0.21,
+    "mass": 300,
+    "swing": 5
+   },
+   "target": {
+    "kind": "wreck",
+    "size": [
+     2.2,
+     1.5,
+     0.1
+    ],
+    "min": [
+     -0.2,
+     -0.2,
+     -0.2
+    ],
+    "max": [
+     0.2,
+     0.2,
+     0.2
+    ],
+    "base": 0
+   },
+   "stand": {
+    "kind": "set",
+    "clamps": []
+   },
+   "window": {
+    "entry": 12.899999999999999,
+    "exit": 13.5
+   },
+   "nominal": {
+    "t": 0,
+    "speedIn": 0,
+    "retention": 0
+   },
+   "shot": {
+    "look": [
+     13.2,
+     0.8,
+     0.7
+    ],
+    "distance": 4.6,
+    "azimuth": 14,
+    "elevation": 6,
+    "fov": 46
+   }
+  }
+ ],
+ "contract": {
+  "module": "web/src/<role>/index.js exporting `stations`: a list of { ids: [station ids], solver: \"the caption's solver line\", create(ctx, params) -> instance } (the page finds it with import.meta.glob; a station without one, or whose data is missing, gets STAGE's placeholder)",
+  "ctx": "{ THREE, TSL, scene, renderer, camera, station (this station's lab.json entry), lab (all of lab.json), mode: \"baked\" | \"live\", dataUrl: the station's data folder, shot: \"gauntlet\" or a live shot name, quality: \"film\" | \"live\" }",
+  "params": "live: { projectile: { kind, diameter, mass, material }, ballIn: { t: 0, p: [x,y,z], v: [x,y,z] } at the window's entry plane, material?: the chosen material for a station that offers several }; baked: {}",
+  "instance": {
+   "group": "a THREE.Object3D in world coordinates (STAGE adds it to the scene)",
+   "duration": "baked: seconds of sim time the run covers, from the ball at the entry plane (t = 0)",
+   "fps": "baked: the simulated frames kept per second (>= 1,000 for impacts)",
+   "pose(t)": "baked: show sim time t (s since the ball crossed the entry plane); any t, either way; t < 0: intact; t > duration: as at duration",
+   "step(dt)": "live: advance the run by dt sim seconds (STAGE calls it with small steps as its clock allows)",
+   "ball(t)": "the ball as the solver has it: { p, v } (world), t as in pose; null once the solver has handed it back",
+   "ballOut": "{ t, p, v } when the ball crosses the exit plane (from the solver: momentum conserved), or { stopped: true, t, p, v } if it stays, or comes back",
+   "events(t0, t1)": "[{ t, kind: \"crack\" | \"break\" | \"shatter\" | \"hit\" | \"split\" | \"tear\" | \"dent\", p: [x,y,z], speed (m/s), energy (J), mass (kg), size (m), count?, material }] for sound and dust",
+   "warm(renderer, camera)": "compile every material it will ever show (STAGE awaits it under the loading bar); never toggle a light or a mesh's castShadow at runtime",
+   "stats()": "{ ms: cost of the last pose/step, pieces, particles, triangles }",
+   "dispose()": "free everything"
+  },
+  "bake": "tools/<role>/bake-<shot>.mjs writes web/public/data/<role>/<station>/: meta.json { station, solver, material, fps, frames, duration, ballIn, ballOut, events (or events.json), bytes, checks } + its own binaries; it reads the ball's state at the entry plane from web/public/data/gauntlet/ball-in/<station>.json (written by npm run gauntlet) or, missing, from this file's nominal speedIn along cannon.aim"
+ },
+ "path": [
+  [
+   0,
+   1.25,
+   0
+  ],
+  [
+   0.4797,
+   1.2631,
+   0
+  ],
+  [
+   0.9591,
+   1.2755,
+   0
+  ],
+  [
+   1.3138,
+   1.2844,
+   0
+  ],
+  [
+   1.7689,
+   1.2951,
+   0
+  ],
+  [
+   2.2,
+   1.3052,
+   -0.0007
+  ],
+  [
+   2.6092,
+   1.3137,
+   -0.0007
+  ],
+  [
+   3.0182,
+   1.3216,
+   -0.0007
+  ],
+  [
+   3.3737,
+   1.3297,
+   -0.0013
+  ],
+  [
+   3.7211,
+   1.3353,
+   -0.0013
+  ],
+  [
+   4.0683,
+   1.3402,
+   -0.0013
+  ],
+  [
+   4.3213,
+   1.3481,
+   0.0017
+  ],
+  [
+   4.6163,
+   1.3512,
+   0.0017
+  ],
+  [
+   4.9111,
+   1.3537,
+   0.0017
+  ],
+  [
+   5.1179,
+   1.3608,
+   0.0048
+  ],
+  [
+   5.3537,
+   1.3617,
+   0.0048
+  ],
+  [
+   5.5894,
+   1.362,
+   0.0048
+  ],
+  [
+   5.8251,
+   1.3617,
+   0.0048
+  ],
+  [
+   5.9942,
+   1.3698,
+   0.0084
+  ],
+  [
+   6.1827,
+   1.3685,
+   0.0084
+  ],
+  [
+   6.3711,
+   1.3666,
+   0.0084
+  ],
+  [
+   6.5595,
+   1.364,
+   0.0084
+  ],
+  [
+   6.7478,
+   1.3608,
+   0.0084
+  ],
+  [
+   6.8706,
+   1.3548,
+   0.0138
+  ],
+  [
+   7.0118,
+   1.3515,
+   0.0138
+  ],
+  [
+   7.153,
+   1.3474,
+   0.0138
+  ],
+  [
+   7.2942,
+   1.3428,
+   0.0138
+  ],
+  [
+   7.4353,
+   1.3375,
+   0.0138
+  ],
+  [
+   7.5764,
+   1.3317,
+   0.0138
+  ],
+  [
+   6.8,
+   1.3563,
+   0.0138
+  ],
+  [
+   6.9412,
+   1.3532,
+   0.0138
+  ],
+  [
+   7.0824,
+   1.3495,
+   0.0138
+  ],
+  [
+   7.2236,
+   1.3452,
+   0.0138
+  ],
+  [
+   7.3647,
+   1.3403,
+   0.0138
+  ],
+  [
+   7.5059,
+   1.3347,
+   0.0138
+  ],
+  [
+   7.647,
+   1.3285,
+   0.0138
+  ],
+  [
+   7.7881,
+   1.3216,
+   0.0138
+  ],
+  [
+   7.9291,
+   1.3142,
+   0.0138
+  ],
+  [
+   8.0702,
+   1.3061,
+   0.0138
+  ],
+  [
+   8.2112,
+   1.2974,
+   0.0138
+  ],
+  [
+   8.3522,
+   1.288,
+   0.0138
+  ],
+  [
+   8.4932,
+   1.2781,
+   0.0138
+  ],
+  [
+   6.9059,
+   1.3541,
+   0.0138
+  ],
+  [
+   7.0471,
+   1.3505,
+   0.0138
+  ],
+  [
+   7.1883,
+   1.3463,
+   0.0138
+  ],
+  [
+   7.3294,
+   1.3416,
+   0.0138
+  ],
+  [
+   7.4706,
+   1.3361,
+   0.0138
+  ],
+  [
+   7.6117,
+   1.3301,
+   0.0138
+  ],
+  [
+   7.7528,
+   1.3234,
+   0.0138
+  ],
+  [
+   7.8939,
+   1.3161,
+   0.0138
+  ],
+  [
+   8.0349,
+   1.3082,
+   0.0138
+  ],
+  [
+   8.1759,
+   1.2996,
+   0.0138
+  ],
+  [
+   8.3169,
+   1.2904,
+   0.0138
+  ],
+  [
+   8.4579,
+   1.2806,
+   0.0138
+  ],
+  [
+   8.5989,
+   1.2702,
+   0.0138
+  ],
+  [
+   8.7398,
+   1.2591,
+   0.0138
+  ],
+  [
+   8.8807,
+   1.2474,
+   0.0138
+  ],
+  [
+   9.0216,
+   1.2351,
+   0.0138
+  ],
+  [
+   9.1625,
+   1.2222,
+   0.0138
+  ],
+  [
+   6.8,
+   1.3563,
+   0.0138
+  ],
+  [
+   6.9412,
+   1.3532,
+   0.0138
+  ],
+  [
+   7.0824,
+   1.3495,
+   0.0138
+  ],
+  [
+   7.2236,
+   1.3452,
+   0.0138
+  ],
+  [
+   7.3647,
+   1.3403,
+   0.0138
+  ],
+  [
+   7.5059,
+   1.3347,
+   0.0138
+  ],
+  [
+   7.647,
+   1.3285,
+   0.0138
+  ],
+  [
+   7.7881,
+   1.3216,
+   0.0138
+  ],
+  [
+   7.9291,
+   1.3142,
+   0.0138
+  ],
+  [
+   8.0702,
+   1.3061,
+   0.0138
+  ],
+  [
+   8.2112,
+   1.2974,
+   0.0138
+  ],
+  [
+   8.3522,
+   1.288,
+   0.0138
+  ],
+  [
+   8.4932,
+   1.2781,
+   0.0138
+  ],
+  [
+   8.6341,
+   1.2675,
+   0.0138
+  ],
+  [
+   8.7751,
+   1.2563,
+   0.0138
+  ],
+  [
+   8.916,
+   1.2444,
+   0.0138
+  ],
+  [
+   9.0569,
+   1.232,
+   0.0138
+  ],
+  [
+   9.1977,
+   1.2189,
+   0.0138
+  ],
+  [
+   9.3386,
+   1.2051,
+   0.0138
+  ],
+  [
+   9.4794,
+   1.1908,
+   0.0138
+  ],
+  [
+   9.6202,
+   1.1758,
+   0.0138
+  ],
+  [
+   9.761,
+   1.1602,
+   0.0138
+  ],
+  [
+   9.9018,
+   1.144,
+   0.0138
+  ],
+  [
+   10.0425,
+   1.1272,
+   0.0138
+  ],
+  [
+   10.1832,
+   1.1097,
+   0.0138
+  ]
+ ]
+}

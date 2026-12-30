@@ -1,0 +1,47 @@
+{
+  "name": "shatterlab",
+  "title": "Shatterlab",
+  "description": "A materials lab with a high-speed camera: an air cannon fires a steel ball through glass, porcelain, ice, wood, metal, clay, concrete and brick, each breaking in its own way, and then you fire your own shot. Made with Daedala, live in three.js WebGPU.",
+  "cli": "node --import ./tools/register.mjs tools/daedala-cli.mjs",
+  "scenes": [
+    "scenes/*.ts",
+    "scenes/*/*.ts"
+  ],
+  "bakes": [
+    {
+      "name": "placeholders",
+      "run": "node --import ./tools/register.mjs tools/stage/bake-placeholders.mjs",
+      "outputs": [
+        "web/public/data/stage/**"
+      ],
+      "scenes": [
+        "scenes/stage/placeholders.ts"
+      ],
+      "doc": "Stand-ins for a station whose own run is missing: each target cut into Voronoi pieces by fracture, glued, and struck by the ball in the rigid solver."
+    },
+    {
+      "name": "gauntlet",
+      "run": "node --import ./tools/register.mjs tools/stage/gauntlet.mjs",
+      "outputs": [
+        "web/public/data/gauntlet/**"
+      ],
+      "scenes": [
+        "scenes/lab.ts"
+      ],
+      "doc": "The Gauntlet's chain: the ball's state at each station's entry plane from the one before (free flight with gravity and drag between), each station's bake run in order, and the whole run's timeline (chain.json) the page plays."
+    }
+  ],
+  "outputs": [
+    "web/public/data/**"
+  ],
+  "page": {
+    "dev": "http://127.0.0.1:4493/",
+    "preview": "http://127.0.0.1:4494/",
+    "run": "npm run dev",
+    "build": "npx vite build web",
+    "dist": "web/dist",
+    "entry": "index.html",
+    "shot": "node tools/shot.mjs <url> <out.png> 20000"
+  },
+  "daedala": ">=0.1.6"
+}

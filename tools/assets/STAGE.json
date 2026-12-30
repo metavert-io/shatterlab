@@ -1,0 +1,11 @@
+{
+  "doc": "STAGE's Poly Haven assets (node tools/fetch-assets.mjs --role STAGE): the lab's floor, its backdrop board, the painted steel of the cannon, its cart and the presses, and the studio HDRI the page lights and reflects with.",
+  "textures": {
+    "floor": { "id": "concrete_floor_worn_001", "size": 2048 },
+    "board": { "id": "painted_plaster_wall", "size": 1024 },
+    "paint": { "id": "blue_metal_plate", "size": 2048 }
+  },
+  "hdris": {
+    "studio": { "id": "monochrome_studio_02", "res": "2k" }
+  }
+}
