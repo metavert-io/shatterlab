@@ -160,6 +160,7 @@ export async function createApp(o = {}) {
     if (ui.done || ui.failed) return;
     if (ui.asked && !ui.anyway) { ui.waiting = true; return; }   // (on the visitor's word)
     ui.done = true;
+    fill.classList.remove('busy'); fill.style.transition = 'none'; fill.style.width = '100%';   // (full at the end, not wherever its sliding part was)
     try { walk.prepare(); } catch (e) { console.warn('walk: no grid of the set (the hall\'s walls still hold)', e); }   // (the set is built: the walk's grid of it, behind the loading screen)
     setTimeout(() => { load.style.opacity = '0'; load.style.pointerEvents = 'none'; setTimeout(() => load.remove(), 800); }, 200);
   };
