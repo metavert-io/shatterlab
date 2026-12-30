@@ -7,10 +7,10 @@ WebGPU. An air cannon fires one 50 mm steel ball down a line of targets: three k
 clay, concrete and a brick wall get shots of their own. Each breaks in its own way, slowed down up to a thousand times, and the
 clock runs both ways. Then you fire your own shot.
 
-<!-- DEMO_REEL -->
+https://github.com/user-attachments/assets/84600c22-7d30-4dad-9108-327bdf784800
 
 **See it live** at [demos.metavert.io/shatterlab](https://demos.metavert.io/shatterlab/index.html), in a browser with WebGPU, and
-more about it at [metavert.io/3dweb/shatterlab](https://metavert.io/3dweb/shatterlab). The first visit downloads about 105 MB.
+more about it at [metavert.io/3dweb/shatterlab](https://metavert.io/3dweb/shatterlab). The first visit downloads about 130 MB.
 
 **The tour** is a little under three minutes. The bar at the bottom runs it either way. The breaks in it were computed
 beforehand by the solvers below and are played back.
@@ -102,7 +102,8 @@ on a Mac mini. `tools/glass`, `tools/solids` and `tools/bonds` have one script a
 - How much the concrete beam's bars yield scatters from one speed of the falling weight to the next: the greatest plastic strain is
   0.0005 to 0.015 between 5.5 and 7.1 m/s, and 0.012 to 0.035 between 7.8 and 10. The recorded 8 m/s was chosen for that.
 - The first visit is heavy: besides the download, the page builds every station and compiles its materials before it opens. With
-  nothing kept from an earlier visit that took 41 seconds in Chromium and 46 in WebKit on a busy Mac mini; opened again, 9 seconds.
+  nothing kept from an earlier visit that took 13 to 41 seconds in Chromium and 46 in WebKit on a Mac mini, by how busy the machine
+  was; opened again, 9 seconds.
 - A shot you fire is coarser than a recorded one, and live tempered glass falls without its pieces touching each other.
 - It has been tried in Chromium and in WebKit, the engine inside Safari, on one Mac mini. It has not been tried in Safari itself,
   on a phone or on a slower laptop.
